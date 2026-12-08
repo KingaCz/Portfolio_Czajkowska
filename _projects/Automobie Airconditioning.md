@@ -1,6 +1,6 @@
 ---
 layout: project
-title: Automobile Airconditioning system re-design
+title: Automobile Airconditioning system Design
 description: Thermo project
 technologies:
   - Math + property tables
