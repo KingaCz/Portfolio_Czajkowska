@@ -1,6 +1,6 @@
 ---
 layout: project
-title: Spaceship Design
+title: S
 description: Just a spaceship that I designed
 technologies:
   - SolidWorks

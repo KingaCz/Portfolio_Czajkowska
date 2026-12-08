@@ -5,9 +5,9 @@ description: Thermo project
 technologies:
   - Math + property tables
 featured: true  # change to true to always show this project on your home page
-image: /assets/images/Parts1&2.jpg
-image: /assets/images/Parts 3 &4.jpg
-image: /assets/image/Parts 5.jpg
+image: /workspaces/Portfolio_Czajkowska/assets/readme/Parts1&2.jpg
+image: assets/readme/parts 3 &4.jpg
+image: /workspaces/Portfolio_Czajkowska/assets/readme/Parts 5.jpg
 imagealt: three pages worth of calculations for this project
 ---
 
